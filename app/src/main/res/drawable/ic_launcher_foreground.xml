@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shield shape centered with padding -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,18L27,30v27c0,24.75 11.52,32.22 27,40.5C69.48,89.22 81,81.75 81,57V30L54,18z"/>
+
+    <!-- Checkmark inside shield -->
+    <path
+        android:fillColor="#0D0D0D"
+        android:pathData="M46,60.5l-9,-9 3,-3 6,6 14,-14 3,3z"/>
+
+</vector>
