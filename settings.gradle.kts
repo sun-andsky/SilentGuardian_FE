@@ -16,9 +16,10 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        maven(url = "https://jitpack.io")
+        maven(url = "https://mvn.0110.be/releases")
     }
 }
 
 rootProject.name = "Application"
 include(":app")
- 
