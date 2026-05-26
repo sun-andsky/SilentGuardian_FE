@@ -9,7 +9,9 @@ android {
     compileSdk {
         version = release(36)
     }
-
+    aaptOptions {
+        noCompress += "tflite"
+    }
     defaultConfig {
         applicationId = "com.example.application"
         minSdk = 29
@@ -41,7 +43,15 @@ android {
         jvmTarget = "11"
     }
 }
+dependencies {
+    // TFLite core — keep these
+    implementation("org.tensorflow:tensorflow-lite:2.14.0")
+    implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
 
+    // REMOVE these two lines entirely
+    // implementation("org.tensorflow:tensorflow-lite-select-tf-ops:2.14.0")
+    // implementation("org.tensorflow:tensorflow-lite-flex:2.14.0")
+}
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
@@ -51,6 +61,9 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+
+    implementation("org.tensorflow:tensorflow-lite:2.14.0")
+    implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
     // Room Database
     implementation("androidx.room:room-runtime:2.6.1")
     implementation("androidx.room:room-ktx:2.6.1")
@@ -79,8 +92,7 @@ dependencies {
     // Coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
     // TensorFlow Lite (for CNN and RNN models)
-    implementation("org.tensorflow:tensorflow-lite:2.14.0")
-    implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
+
     // Twilio SMS (add later in Module 7)
     // implementation 'com.twilio.sdk:twilio:9.14.0'
 }

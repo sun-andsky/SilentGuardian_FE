@@ -1,0 +1,75 @@
+{
+  "cnn_weight": 0.45,
+  "rnn_weight": 0.55,
+  "emergency_threshold": 0.4,
+  "audio_classes": [
+    "background",
+    "glass_breaking",
+    "heavy_thud",
+    "music_tv",
+    "scream",
+    "speech_normal"
+  ],
+  "emergency_audio_classes": [
+    "glass_breaking",
+    "heavy_thud",
+    "scream"
+  ],
+  "emergency_audio_indices": [
+    1,
+    2,
+    4
+  ],
+  "cnn_input_shape": [
+    128,
+    44,
+    3
+  ],
+  "sample_rate_hz": 22050,
+  "duration_sec": 1.0,
+  "n_mels": 128,
+  "hop_length": 512,
+  "n_fft": 2048,
+  "fmin": 50,
+  "fmax": 8000,
+  "motion_classes": [
+    "BACK_TAP",
+    "FALL",
+    "NORMAL",
+    "VIOLENT_MOTION"
+  ],
+  "emergency_motion_classes": [
+    "FALL",
+    "VIOLENT_MOTION",
+    "BACK_TAP"
+  ],
+  "emergency_motion_indices": [
+    1,
+    3,
+    0
+  ],
+  "window_size": 200,
+  "step_size": 100,
+  "n_acc_features": 3,
+  "sample_rate_motion_hz": 100,
+  "scaler_mean": [
+    0.09326312095857021,
+    0.01034115899428435,
+    0.6216213450385373
+  ],
+  "scaler_std": [
+    5.984560218730057,
+    5.998043808920819,
+    6.313750550943632
+  ],
+  "fall_class_index": 1,
+  "cnn_test_accuracy": 0.9779,
+  "cnn_test_f1": 0.9779,
+  "rnn_test_accuracy": 0.995,
+  "rnn_test_f1": 0.995,
+  "fusion_test_accuracy": 0.991,
+  "fusion_test_f1": 0.9953,
+  "fusion_roc_auc": 0.9933,
+  "simplernn_test_accuracy": 0.9924,
+  "simplernn_test_f1": 0.9924
+}
